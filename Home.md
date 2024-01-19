@@ -3,6 +3,30 @@
 ## Knowledge Tree
 
 1. What is cluster.tools
+2. Core
+   1. Intro to Clusters
+   2. Intro to Modules
+   3. Intro to Mounting
+   4. Intro to Processors
+   5. Config Management
+   6. Statistics
+   7. Scheduling
+   8. Caching
+   9. Load Balancing
+   
+3. Processors
+   1. Extract, Transform, Load
+   2. Lambda (future)
+   3. Batch vs Stream
+
+
+## Roadmap
+
+1. Improved Test Coverage
+2. Authentication / Security
+3. Zoned Permissions
+
+## Other
 
 ### Features (outdated)
 
