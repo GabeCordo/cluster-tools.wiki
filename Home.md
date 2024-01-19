@@ -1,6 +1,10 @@
-Welcome to the etl wiki!
+# Welcome to the cluster.tools wiki!
 
-### Features
+## Knowledge Tree
+
+1. What is cluster.tools
+
+### Features (outdated)
 
 1. Config for persistent and configurable data
 2. Auth endpoints can be dynamically added to the system upon startup through the config
