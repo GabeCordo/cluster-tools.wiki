@@ -1,1 +1,16 @@
-A software orchestration framework for extract-transform-load process deployment and scaling. Developers can write and link custom ETL functions for data processing, that will be provisioned and scaled according to data velocity and processing demand made by the deployed functions. In production, ETL functions can be provisioned manually (or by script) through function calls over RPC using the "fast backend" framework. ETL processes can be mounted or unmounted depending on whether the administrator wishes to allow RPC calls to provision new instances of the ETL process.
+The cluster.tools core is a _cloud_ orchestration tool for Lambda and ETL functions. The power of the core is through handling multiple functionalities that are required for cloud pipelines but distract developers from building the transformations functions that are most important for business or product requirements.
+
+
+It is important to note that the core itself does not provision (execute) any code itself, but rather is responsible for distributing calls to executables called _processors_ that are responsible for providing a common interface for the core to call code. The interface between the core and processor is an HTTP REST API that accepts data in a JSON format for sending/receiving content. The details of the interface are described in more detail within the _processor_ page.
+
+
+Some of the functionality includes:
+1. Dynamic Registering of Processors
+2. Encapsulation/Isolation of Code into Register-able Modules 
+3. Module Versioning
+4. Dynamic Availability through Mounting and Unmounting
+4. Remote Procedure Calls
+5. Load Balancing Across Processors with a common registered module
+3. Configuration Management
+4. Short Term Caching
+5. Statistic Monitoring
