@@ -1,0 +1,1 @@
+Developed by Gabriel Cordovado with assistance from friends. All work is open sourced to the public domain. All works done independently with no assistance or relation to the organizations contributors are apart of.
